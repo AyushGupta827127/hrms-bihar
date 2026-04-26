@@ -1,0 +1,3 @@
+<template>
+    Zila Dashboard
+</template>

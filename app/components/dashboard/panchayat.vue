@@ -1,0 +1,3 @@
+<template>
+    Panchayat Dashboard
+</template>
